@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "hxt.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["HeldItemRendererMixin", "SkyRenderingMixin", "PlayerEntityRendererMixin", "PlayerEntityModelAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
